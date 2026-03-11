@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+</head>
+<body>
+    <style>
+       body {
+            margin: 0;
+            background: black;
+        }
+    </style>
+    <div class="fixed text-sm text-white ml-2 mt-1">
+        <span>Score: </span>
+        <span id="scoreEl">0</span>
+    </div>
+
+    <div class="fixed inset-0 flex items-center justify-center" id="modalEl">
+        <div class="bg-white max-w-md w-full p-6 text-center ">
+            <h1 class="text-4xl" id="finalScore">0</h1>
+            <p class="text-gray-500 text-xl mb-4">Points</p>
+            <div class="bg-blue">
+                <button id="start-game" class="bg-blue-500 w-full rounded-full py-2 text-white text-xl" >Start Game</button>
+            </div>
+        </div>
+    </div>
+    <canvas></canvas>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script type="module" src="index.js"></script>
+
+</body>
+</html>
